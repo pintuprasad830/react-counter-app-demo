@@ -1,4 +1,4 @@
-# React Counter App
+# React Counter App-Demo
 
 A simple counter application built using React JS and Bootstrap.
 
